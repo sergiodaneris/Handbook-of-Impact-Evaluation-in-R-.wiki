@@ -1,5 +1,14 @@
 **The Handbook of Impact Evaluation in R **
 
+_Bases de dados:_
+
+* hh_91.dta: Este arquivo contém os dados de 1991 sobre 826 lares (observações). Esses dados possuem 24 variáveis com informações no nível do domicílio (educação do chefe da família, posse de terra, despesas, etc.) e no nível da vila (infraestrutura, informações sobre preços dos principais bens de consumo, etc.).
+
+* hh_98.dta: Este arquivo é a versão em painel de 1998 do hh_91.dta. Ele inclui 303 novos lares, totalizando 1.129 lares (observações). Esses dados contêm as mesmas variáveis no nível do domicílio e da vila que o hh_91.dta.
+
+* hh_9198.dta: Este é um conjunto de dados em painel restrito aos 826 lares entrevistados em ambos os anos. Ele está no formato de séries temporais.
+
+ 
 _Lista de Variáveis:_
 
 * nh: ID da HH
