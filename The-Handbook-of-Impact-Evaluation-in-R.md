@@ -36,7 +36,7 @@ _Lista de Variáveis:_
 * oil: Preço do óleo comestível na vila (Tk)
 
 
-_Observações _: 
+_Observações:_
 
 * HH = Household = Lar/ Familia/ Residência
 
