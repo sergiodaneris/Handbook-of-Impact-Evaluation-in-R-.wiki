@@ -8,7 +8,7 @@ _Bases de dados:_
 
 * hh_9198.dta: Este é um conjunto de dados em painel restrito aos 826 lares entrevistados em ambos os anos. Ele está no formato de séries temporais.
 
-HH = Household = Lar
+HH = Household = Lar/ Familia/ Residência
  
 _Lista de Variáveis:_
 
