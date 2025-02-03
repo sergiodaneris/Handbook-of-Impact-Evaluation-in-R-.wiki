@@ -8,8 +8,6 @@ _Bases de dados:_
 
 * hh_9198.dta: Este é um conjunto de dados em painel restrito aos 826 lares entrevistados em ambos os anos. Ele está no formato de séries temporais.
 
-HH = Household = Lar/ Familia/ Residência
- 
 _Lista de Variáveis:_
 
 * nh: ID da HH
@@ -38,6 +36,11 @@ _Lista de Variáveis:_
 * oil: Preço do óleo comestível na vila (Tk)
 
 
+_Observações _: 
+
+* HH = Household = Lar/ Familia/ Residência
+
+* A abreviação "Tk/ano" significa "Taka por ano". O Taka (Tk) é a moeda oficial de Bangladesh
 
 
 
